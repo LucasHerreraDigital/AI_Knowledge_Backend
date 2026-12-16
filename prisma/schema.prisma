@@ -115,7 +115,6 @@ model Message {
 
   tokens Int?
   model  String?
-
   createdAt DateTime @default(now())
 }
 
