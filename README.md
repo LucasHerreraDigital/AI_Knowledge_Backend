@@ -38,8 +38,6 @@ The frontend provides the user interface for interacting with the AI Knowledge a
 
 ## Installation and Setup
 
-## Installation and Setup
-
 ### Prerequisites
 
 Make sure you have the following tools installed:
