@@ -30,6 +30,14 @@ The application uses semantic search to retrieve relevant information and provid
 - Docker
 - Docker Compose
 
+## Frontend
+
+The frontend provides the user interface for interacting with the AI Knowledge application.
+
+[AI Knowledge - Frontend Repository](https://github.com/LucasHerreraDigital/AI_Knowledge_Frontend)
+
+## Installation and Setup
+
 ## Installation and Setup
 
 ### Prerequisites
